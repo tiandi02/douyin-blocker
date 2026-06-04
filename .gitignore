@@ -1,0 +1,11 @@
+# 构建输出
+*.log
+*.pid
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统
+Thumbs.db
+Desktop.ini
